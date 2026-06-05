@@ -1,0 +1,3 @@
+interface:
+  display_name: "Mooncake TENT Config"
+  short_description: "Create and review Mooncake TENT transfer-engine JSON configs"

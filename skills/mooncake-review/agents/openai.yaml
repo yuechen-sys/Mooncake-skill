@@ -1,0 +1,3 @@
+interface:
+  display_name: "Mooncake Review"
+  short_description: "Review and validate Mooncake TE, EP, and PG changes"
